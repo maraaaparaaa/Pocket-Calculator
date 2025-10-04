@@ -1,0 +1,40 @@
+Exception at PC 0x00007FFEA4C0BA99
+Unable to capture context for thread 4472 in process 8888, can not generate back trace
+Exception at PC 0x00007FFEA4C0BA99
+Unable to capture context for thread 3924 in process 8888, can not generate back trace
+Unable to capture context for thread 4248 in process 8888, can not generate back trace
+Exception at PC 0x00007FFE1A3ABB93
+Printing stacktrace...
+
+Unable to capture context for thread 4248 in process 8888, can not generate back trace
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+[0]  [0x00007FFE1A3ABB93]
+[1]  [0x00007FFE1A3ABB93]
+[2]  [0x00007FFE1A3AB4A1]
+[3]  [0x00007FFE1A3AB3EF]
+[4]  [0x00007FFE1A3919FE]
+[5]  [0x00007FFE1A390ED1]
+[6]  [0x00007FFE1A390D76]
+[7]  [0x00007FFE1A3379F6]
+[8]  [0x00007FFE1A327AFB]
+[9]  [0x00007FFE1A44E90A]
+[10]  [0x00007FFE1A469F87]
+[11]  [0x00007FFE1A46A05F]
+[12] (BaseThreadInitThunk+0x14) [0x00007FFEA6DF7344]
+[13] (RtlUserThreadStart+0x21) [0x00007FFEA70026B1]
+Done
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99
+Exception at PC 0x00007FFEA4C0BA99

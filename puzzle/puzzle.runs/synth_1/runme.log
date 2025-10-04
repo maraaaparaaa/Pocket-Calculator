@@ -1,0 +1,746 @@
+
+*** Running vivado
+    with args -log UE.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source UE.tcl
+
+
+****** Vivado v2016.4 (64-bit)
+  **** SW Build 1756540 on Mon Jan 23 19:11:23 MST 2017
+  **** IP Build 1755317 on Mon Jan 23 20:30:07 MST 2017
+    ** Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+
+source UE.tcl -notrace
+Command: synth_design -top UE -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 8 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 278.648 ; gain = 68.387
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'UE' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:27]
+INFO: [Synth 8-3491] module 'freq_div_1hz' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_1hz.vhd:6' bound to instance 'fd' of component 'freq_div_1hz' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:217]
+INFO: [Synth 8-638] synthesizing module 'freq_div_1hz' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_1hz.vhd:12]
+WARNING: [Synth 8-614] signal 'temp' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_1hz.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'freq_div_1hz' (1#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_1hz.vhd:12]
+INFO: [Synth 8-3491] module 'dec_counter' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/dec_counter.vhd:7' bound to instance 'c1' of component 'dec_counter' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:218]
+INFO: [Synth 8-638] synthesizing module 'dec_counter' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/dec_counter.vhd:15]
+WARNING: [Synth 8-614] signal 'count' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/dec_counter.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'dec_counter' (2#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/dec_counter.vhd:15]
+INFO: [Synth 8-3491] module 'dec_counter' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/dec_counter.vhd:7' bound to instance 'c2' of component 'dec_counter' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:219]
+INFO: [Synth 8-3491] module 'counter2_0' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/counter2_0.vhd:36' bound to instance 'c3' of component 'counter2_0' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:220]
+INFO: [Synth 8-638] synthesizing module 'counter2_0' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/counter2_0.vhd:44]
+WARNING: [Synth 8-614] signal 'count' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/counter2_0.vhd:48]
+INFO: [Synth 8-256] done synthesizing module 'counter2_0' (3#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/counter2_0.vhd:44]
+INFO: [Synth 8-3491] module 'debouncer' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:34' bound to instance 'd' of component 'debouncer' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:222]
+INFO: [Synth 8-638] synthesizing module 'debouncer' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:41]
+INFO: [Synth 8-3491] module 'freq_div_1hz' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_1hz.vhd:6' bound to instance 'fd' of component 'freq_div_1hz' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:56]
+INFO: [Synth 8-3491] module 'd_flipflop' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/D_flipflop.vhd:36' bound to instance 'd1' of component 'd_flipflop' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:57]
+INFO: [Synth 8-638] synthesizing module 'd_flipflop' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/D_flipflop.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'd_flipflop' (4#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/D_flipflop.vhd:43]
+INFO: [Synth 8-3491] module 'd_flipflop' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/D_flipflop.vhd:36' bound to instance 'd2' of component 'd_flipflop' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:58]
+INFO: [Synth 8-3491] module 'd_flipflop' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/D_flipflop.vhd:36' bound to instance 'd3' of component 'd_flipflop' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:59]
+INFO: [Synth 8-256] done synthesizing module 'debouncer' (5#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/debouncer.vhd:41]
+INFO: [Synth 8-3491] module 'create_number' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/create_bcd_number.vhd:35' bound to instance 'bcd' of component 'create_number' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:224]
+INFO: [Synth 8-638] synthesizing module 'create_number' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/create_bcd_number.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'create_number' (6#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/create_bcd_number.vhd:41]
+INFO: [Synth 8-3491] module 'reg_mem' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_mem.vhd:6' bound to instance 'nrx' of component 'reg_mem' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:226]
+INFO: [Synth 8-638] synthesizing module 'reg_mem' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_mem.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'reg_mem' (7#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_mem.vhd:15]
+INFO: [Synth 8-3491] module 'reg_mem' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_mem.vhd:6' bound to instance 'nry' of component 'reg_mem' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:227]
+INFO: [Synth 8-3491] module 'sum8bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:5' bound to instance 's' of component 'sum8bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:229]
+INFO: [Synth 8-638] synthesizing module 'sum8bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:14]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-638] synthesizing module 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'sum1bit' (8#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:13]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-3491] module 'sum1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum1bit.vhd:5' bound to instance 'f' of component 'sum1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'sum8bit' (9#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sum8bit.vhd:14]
+INFO: [Synth 8-3491] module 'scazator8biti' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:5' bound to instance 'dd' of component 'scazator8biti' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:232]
+INFO: [Synth 8-638] synthesizing module 'scazator8biti' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:13]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-638] synthesizing module 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'scazator1bit' (10#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:42]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-3491] module 'scazator1bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator1bit.vhd:34' bound to instance 'f' of component 'scazator1bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'scazator8biti' (11#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/scazator8bit.vhd:13]
+INFO: [Synth 8-3491] module 'MultTop' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:5' bound to instance 'prod' of component 'MultTop' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:234]
+INFO: [Synth 8-638] synthesizing module 'MultTop' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:14]
+	Parameter N bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'Controller' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/Controller.vhd:6' bound to instance 'C' of component 'Controller' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:50]
+INFO: [Synth 8-638] synthesizing module 'Controller' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/Controller.vhd:17]
+	Parameter N bound to: 3 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Controller' (12#1) [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/Controller.vhd:17]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'AdderN' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/AdderN.vhd:6' bound to instance 'A' of component 'AdderN' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:52]
+INFO: [Synth 8-638] synthesizing module 'AdderN' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/AdderN.vhd:12]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'AdderN' (13#1) [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/AdderN.vhd:12]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'RegN' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:5' bound to instance 'M' of component 'RegN' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:54]
+INFO: [Synth 8-638] synthesizing module 'RegN' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:16]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'RegN' (14#1) [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:16]
+	Parameter N bound to: 8 - type: integer 
+INFO: [Synth 8-3491] module 'RegN' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:5' bound to instance 'Q' of component 'RegN' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:56]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'RegN' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:5' bound to instance 'ACC' of component 'RegN' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'RegN__parameterized2' [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:16]
+	Parameter N bound to: 9 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'RegN__parameterized2' (14#1) [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/RegN.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'MultTop' (15#1) [C:/Users/user/Desktop/fac/PSN/proiect/multiplier/multiplier/multiplier.srcs/sources_1/new/TopLevel.vhd:14]
+INFO: [Synth 8-3491] module 'Divider' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/divider2_0/divider2_0.srcs/sources_1/new/div.vhd:6' bound to instance 'divi' of component 'Divider' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:236]
+INFO: [Synth 8-638] synthesizing module 'Divider' [C:/Users/user/Desktop/fac/PSN/proiect/divider2_0/divider2_0.srcs/sources_1/new/div.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'Divider' (16#1) [C:/Users/user/Desktop/fac/PSN/proiect/divider2_0/divider2_0.srcs/sources_1/new/div.vhd:16]
+INFO: [Synth 8-3491] module 'mem_mul_div' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mem_mul_div.vhd:34' bound to instance 'memmul' of component 'mem_mul_div' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:241]
+INFO: [Synth 8-638] synthesizing module 'mem_mul_div' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mem_mul_div.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'mem_mul_div' (17#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mem_mul_div.vhd:43]
+INFO: [Synth 8-3491] module 'mem_mul_div' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mem_mul_div.vhd:34' bound to instance 'memdiv' of component 'mem_mul_div' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:242]
+INFO: [Synth 8-3491] module 'comp8bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/comp8bit.vhd:34' bound to instance 'cmp' of component 'comp8bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:244]
+INFO: [Synth 8-638] synthesizing module 'comp8bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/comp8bit.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'comp8bit' (18#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/comp8bit.vhd:42]
+INFO: [Synth 8-3491] module 'sign_and_operation' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sign_and_operation.vhd:34' bound to instance 'op' of component 'sign_and_operation' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:245]
+INFO: [Synth 8-638] synthesizing module 'sign_and_operation' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sign_and_operation.vhd:46]
+WARNING: [Synth 8-614] signal 'greater_than' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sign_and_operation.vhd:52]
+WARNING: [Synth 8-614] signal 'equal' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sign_and_operation.vhd:52]
+INFO: [Synth 8-256] done synthesizing module 'sign_and_operation' (19#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sign_and_operation.vhd:46]
+INFO: [Synth 8-3491] module 'reg_result' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_result.vhd:35' bound to instance 'res' of component 'reg_result' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:247]
+INFO: [Synth 8-638] synthesizing module 'reg_result' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_result.vhd:52]
+INFO: [Synth 8-226] default block is never used [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_result.vhd:71]
+INFO: [Synth 8-256] done synthesizing module 'reg_result' (20#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/reg_result.vhd:52]
+INFO: [Synth 8-3491] module 'bcd_to_dec' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/bcd_to_dec.vhd:36' bound to instance 'outnr' of component 'bcd_to_dec' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:249]
+INFO: [Synth 8-638] synthesizing module 'bcd_to_dec' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/bcd_to_dec.vhd:42]
+INFO: [Synth 8-256] done synthesizing module 'bcd_to_dec' (21#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/bcd_to_dec.vhd:42]
+INFO: [Synth 8-3491] module 'bcd_to_dec' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/bcd_to_dec.vhd:36' bound to instance 'outdiv' of component 'bcd_to_dec' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:251]
+INFO: [Synth 8-3491] module 'UC' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:34' bound to instance 'c' of component 'UC' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:253]
+INFO: [Synth 8-638] synthesizing module 'UC' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:49]
+WARNING: [Synth 8-614] signal 'button_out' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:73]
+WARNING: [Synth 8-614] signal 'mul' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:73]
+WARNING: [Synth 8-614] signal 'div' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:73]
+WARNING: [Synth 8-614] signal 'Y' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:73]
+WARNING: [Synth 8-614] signal 'Done_mul' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:73]
+WARNING: [Synth 8-614] signal 'Done_div' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:73]
+INFO: [Synth 8-256] done synthesizing module 'UC' (22#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:49]
+INFO: [Synth 8-3491] module 'display' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:14' bound to instance 'di' of component 'display' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:258]
+INFO: [Synth 8-638] synthesizing module 'display' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:28]
+INFO: [Synth 8-3491] module 'frecv_div_disp' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_disp.vhd:35' bound to instance 'fq' of component 'frecv_div_disp' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:71]
+INFO: [Synth 8-638] synthesizing module 'frecv_div_disp' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_disp.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'frecv_div_disp' (23#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/frecv_div_disp.vhd:41]
+INFO: [Synth 8-3491] module 'mux4bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:14' bound to instance 'm4' of component 'mux4bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:72]
+INFO: [Synth 8-638] synthesizing module 'mux4bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:27]
+INFO: [Synth 8-226] default block is never used [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:32]
+WARNING: [Synth 8-614] signal 'input0' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input1' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input2' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input3' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input4' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input5' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input6' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+WARNING: [Synth 8-614] signal 'input7' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'mux4bit' (24#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux4bit.vhd:27]
+INFO: [Synth 8-3491] module 'segdec' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/segdec.vhd:34' bound to instance 'sd' of component 'segdec' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:74]
+INFO: [Synth 8-638] synthesizing module 'segdec' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/segdec.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'segdec' (25#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/segdec.vhd:39]
+INFO: [Synth 8-3491] module 'mux8bit' declared at 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:34' bound to instance 'm8' of component 'mux8bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:75]
+INFO: [Synth 8-638] synthesizing module 'mux8bit' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:47]
+WARNING: [Synth 8-614] signal 'input0' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input1' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input2' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input3' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input4' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input5' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input6' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+WARNING: [Synth 8-614] signal 'input7' is read in the process but is not in the sensitivity list [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'mux8bit' (26#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/mux8bit.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'display' (27#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/display.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'UE' (28#1) [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UE.vhd:27]
+WARNING: [Synth 8-3331] design debouncer has unconnected port en
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 316.113 ; gain = 105.852
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 316.113 ; gain = 105.852
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/vivado/Nexys-A7-100T-Master - Copy.xdc]
+Finished Parsing XDC File [D:/vivado/Nexys-A7-100T-Master - Copy.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/vivado/Nexys-A7-100T-Master - Copy.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/UE_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/UE_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/vivado/Nexys-A7-100T-Master.xdc]
+WARNING: [Vivado 12-584] No ports matched 'a[0]'. [D:/vivado/Nexys-A7-100T-Master.xdc:12]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:12]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[1]'. [D:/vivado/Nexys-A7-100T-Master.xdc:13]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:13]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[2]'. [D:/vivado/Nexys-A7-100T-Master.xdc:14]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:14]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[3]'. [D:/vivado/Nexys-A7-100T-Master.xdc:15]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:15]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[4]'. [D:/vivado/Nexys-A7-100T-Master.xdc:16]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:16]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[5]'. [D:/vivado/Nexys-A7-100T-Master.xdc:17]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:17]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[6]'. [D:/vivado/Nexys-A7-100T-Master.xdc:18]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:18]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'a[7]'. [D:/vivado/Nexys-A7-100T-Master.xdc:19]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:19]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[0]'. [D:/vivado/Nexys-A7-100T-Master.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:20]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[1]'. [D:/vivado/Nexys-A7-100T-Master.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:21]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[2]'. [D:/vivado/Nexys-A7-100T-Master.xdc:22]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:22]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[3]'. [D:/vivado/Nexys-A7-100T-Master.xdc:23]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:23]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[4]'. [D:/vivado/Nexys-A7-100T-Master.xdc:24]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:24]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[5]'. [D:/vivado/Nexys-A7-100T-Master.xdc:25]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:25]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[6]'. [D:/vivado/Nexys-A7-100T-Master.xdc:26]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:26]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'b[7]'. [D:/vivado/Nexys-A7-100T-Master.xdc:27]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:27]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[0]'. [D:/vivado/Nexys-A7-100T-Master.xdc:30]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:30]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[1]'. [D:/vivado/Nexys-A7-100T-Master.xdc:31]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:31]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[2]'. [D:/vivado/Nexys-A7-100T-Master.xdc:32]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:32]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[3]'. [D:/vivado/Nexys-A7-100T-Master.xdc:33]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:33]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[4]'. [D:/vivado/Nexys-A7-100T-Master.xdc:34]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:34]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[5]'. [D:/vivado/Nexys-A7-100T-Master.xdc:35]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:35]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[6]'. [D:/vivado/Nexys-A7-100T-Master.xdc:36]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:36]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 's[7]'. [D:/vivado/Nexys-A7-100T-Master.xdc:37]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:37]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'cout'. [D:/vivado/Nexys-A7-100T-Master.xdc:38]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:38]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'cin'. [D:/vivado/Nexys-A7-100T-Master.xdc:77]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [D:/vivado/Nexys-A7-100T-Master.xdc:77]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [D:/vivado/Nexys-A7-100T-Master.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 625.082 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:20 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:20 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:20 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "counter" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "temp" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Controller'
+INFO: [Synth 8-5544] ROM "Load" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "Shift" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "AddA" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "Done" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ready" won't be mapped to Block RAM because address size (2) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state_next" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "op" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5545] ROM "sute_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "zeci_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "unitati_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5546] ROM "ENdiv" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "nxstate" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   halts |                            00001 |                              000
+                   inits |                            00010 |                              001
+                  qtemps |                            00100 |                              010
+                    adds |                            01000 |                              011
+                  shifts |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'Controller'
+WARNING: [Synth 8-327] inferring latch for variable 'op_reg' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/sign_and_operation.vhd:58]
+WARNING: [Synth 8-327] inferring latch for variable 'LDmemMul_reg' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:131]
+WARNING: [Synth 8-327] inferring latch for variable 'LDmemdiv_reg' [C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.srcs/sources_1/new/UC.vhd:140]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 6     
+	   2 Input     31 Bit       Adders := 6     
+	   2 Input      9 Bit       Adders := 1     
+	   3 Input      9 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 10    
+	   2 Input      3 Bit       Adders := 1     
++---XORs : 
+	   3 Input      1 Bit         XORs := 16    
++---Registers : 
+	               32 Bit    Registers := 2     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 4     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 5     
+	                4 Bit    Registers := 6     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 6     
+	   2 Input     31 Bit        Muxes := 6     
+	   5 Input     17 Bit        Muxes := 1     
+	   4 Input     17 Bit        Muxes := 1     
+	   4 Input     16 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 4     
+	   8 Input      5 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 3     
+	   3 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 18    
+	   2 Input      3 Bit        Muxes := 2     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 26    
+	   5 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 1     
+	  14 Input      1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module freq_div_1hz 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module dec_counter 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module counter2_0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 1     
+Module reg_mem 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
+Module sum1bit 
+Detailed RTL Component Info : 
++---XORs : 
+	   3 Input      1 Bit         XORs := 1     
+Module scazator1bit 
+Detailed RTL Component Info : 
++---XORs : 
+	   3 Input      1 Bit         XORs := 1     
+Module scazator8biti 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 2     
+Module Controller 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   8 Input      5 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 1     
+Module AdderN 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      9 Bit       Adders := 1     
+Module RegN 
+Detailed RTL Component Info : 
++---Registers : 
+	                8 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module RegN__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	                9 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module Divider 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input      9 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               17 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
++---Muxes : 
+	   5 Input     17 Bit        Muxes := 1     
+	   4 Input     17 Bit        Muxes := 1     
+	   4 Input      4 Bit        Muxes := 2     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 3     
+Module mem_mul_div 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module sign_and_operation 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      2 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 13    
+	   5 Input      1 Bit        Muxes := 1     
+Module reg_result 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   4 Input     16 Bit        Muxes := 2     
+	   2 Input     16 Bit        Muxes := 1     
+	   3 Input      4 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 1     
+Module bcd_to_dec 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input     31 Bit       Adders := 3     
+	   2 Input      4 Bit       Adders := 3     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input     31 Bit        Muxes := 3     
+	   2 Input      4 Bit        Muxes := 6     
+Module UC 
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 1     
++---Muxes : 
+	   4 Input      4 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 6     
+	   2 Input      3 Bit        Muxes := 2     
+	  14 Input      1 Bit        Muxes := 9     
+	   2 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "sute_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "zeci_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "unitati_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "sute_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "zeci_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "unitati_dec0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "fd/counter" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "fd/temp" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "d/fd/counter" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "d/fd/temp" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5546] ROM "c/ENdiv" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\c/LDmemdiv_reg )
+INFO: [Synth 8-3886] merging instance 'i_13' (FD) to 'i_12'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (i_12)
+INFO: [Synth 8-3886] merging instance 'res/semn_out_reg[0]' (FDRE) to 'res/semn_out_reg[2]'
+INFO: [Synth 8-3886] merging instance 'res/semn_out_reg[1]' (FDSE) to 'res/semn_out_reg[3]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\res/semn_out_reg[3] )
+WARNING: [Synth 8-3332] Sequential element (c/LDmemdiv_reg) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/semn_out_reg[3]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (i_12) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[15]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[14]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[13]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[12]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[11]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[10]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[9]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (memdiv/Output_reg[8]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[7]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[6]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[5]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[4]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[3]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[2]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[1]) is unused and will be removed from module UE.
+WARNING: [Synth 8-3332] Sequential element (res/cat_reg[0]) is unused and will be removed from module UE.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:29 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:38 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:38 . Memory (MB): peak = 625.082 ; gain = 414.820
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:39 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |   317|
+|3     |LUT1   |   196|
+|4     |LUT2   |   201|
+|5     |LUT3   |   380|
+|6     |LUT4   |   193|
+|7     |LUT5   |   442|
+|8     |LUT6   |   701|
+|9     |MUXF7  |     5|
+|10    |FDCE   |    31|
+|11    |FDRE   |   192|
+|12    |LD     |     3|
+|13    |IBUF   |    13|
+|14    |OBUF   |    16|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+---------------------+------+
+|      |Instance |Module               |Cells |
++------+---------+---------------------+------+
+|1     |top      |                     |  2691|
+|2     |  bcd    |create_number        |    21|
+|3     |  c      |UC                   |    31|
+|4     |  c1     |dec_counter          |    10|
+|5     |  c2     |dec_counter_0        |    16|
+|6     |  c3     |counter2_0           |    16|
+|7     |  cmp    |comp8bit             |     1|
+|8     |  d      |debouncer            |    88|
+|9     |    d1   |d_flipflop           |     2|
+|10    |    d2   |d_flipflop_4         |     1|
+|11    |    d3   |d_flipflop_5         |     2|
+|12    |    fd   |freq_div_1hz_6       |    83|
+|13    |  dd     |scazator8biti        |     1|
+|14    |  di     |display              |    70|
+|15    |    fq   |frecv_div_disp       |    70|
+|16    |  divi   |Divider              |    81|
+|17    |  fd     |freq_div_1hz         |    83|
+|18    |  memdiv |mem_mul_div          |     8|
+|19    |  memmul |mem_mul_div_1        |    16|
+|20    |  nrx    |reg_mem              |    24|
+|21    |  nry    |reg_mem_2            |    41|
+|22    |  op     |sign_and_operation   |    20|
+|23    |  outnr  |bcd_to_dec           |   612|
+|24    |  prod   |MultTop              |    78|
+|25    |    ACC  |RegN__parameterized2 |    18|
+|26    |    C    |Controller           |    19|
+|27    |    M    |RegN                 |    26|
+|28    |    Q__0 |RegN_3               |    15|
+|29    |  res    |reg_result           |  1157|
++------+---------+---------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 22 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:29 . Memory (MB): peak = 655.527 ; gain = 136.297
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:40 . Memory (MB): peak = 655.527 ; gain = 445.266
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 333 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  LD => LDCE: 3 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+186 Infos, 76 Warnings, 26 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:33 ; elapsed = 00:00:39 . Memory (MB): peak = 655.527 ; gain = 445.266
+INFO: [Common 17-1381] The checkpoint 'C:/Users/user/Desktop/fac/PSN/proiect/PUZZLE/puzzle/puzzle.runs/synth_1/UE.dcp' has been generated.
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 655.527 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Tue Jun 04 08:07:14 2024...

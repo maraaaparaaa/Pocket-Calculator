@@ -1,0 +1,89 @@
+Copyright 1986-2016 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2016.4 (win64) Build 1756540 Mon Jan 23 19:11:23 MST 2017
+| Date         : Tue Jun 04 08:07:50 2024
+| Host         : DESKTOP-IRVR5Q0 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file UE_control_sets_placed.rpt
+| Design       : UE
+| Device       : xc7a100t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Flip-Flop Distribution
+3. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    20 |
+| Unused register locations in slices containing registers |    62 |
++----------------------------------------------------------+-------+
+
+
+2. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              36 |           14 |
+| No           | No                    | Yes                    |              14 |            5 |
+| No           | Yes                   | No                     |              66 |           18 |
+| Yes          | No                    | No                     |              53 |           16 |
+| Yes          | No                    | Yes                    |              17 |            4 |
+| Yes          | Yes                   | No                     |              40 |           14 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+3. Detailed Control Set Information
+-----------------------------------
+
++-------------------------+------------------------------------+------------------------+------------------+----------------+
+|       Clock Signal      |            Enable Signal           |    Set/Reset Signal    | Slice Load Count | Bel Load Count |
++-------------------------+------------------------------------+------------------------+------------------+----------------+
+|  c/LDmemMul_reg_i_1_n_0 |                                    |                        |                1 |              1 |
+|  op/op_reg[1]_i_2_n_0   |                                    |                        |                1 |              2 |
+|  clk_IBUF_BUFG          | prod/C/Shift                       | prod/C/out[1]          |                1 |              3 |
+|  fd/CLK                 | en_IBUF[0]                         | c1/count[3]_i_1__1_n_0 |                1 |              4 |
+|  fd/CLK                 | en_IBUF[1]                         | c2/count[3]_i_1__0_n_0 |                1 |              4 |
+|  fd/CLK                 | en_IBUF[2]                         | c3/count[3]_i_1_n_0    |                1 |              4 |
+|  clk_IBUF_BUFG          | prod/C/FSM_onehot_state[4]_i_1_n_0 |                        |                3 |              5 |
+|  clk_IBUF_BUFG          | divi/z_next0                       | reset_IBUF             |                1 |              7 |
+|  clk_IBUF_BUFG          | c/Q_reg[7][0]                      |                        |                2 |              8 |
+|  clk_IBUF_BUFG          | c/Q_reg[7]_0[0]                    |                        |                3 |              8 |
+|  clk_IBUF_BUFG          | prod/C/Dinternal_reg[7]            |                        |                2 |              8 |
+|  clk_IBUF_BUFG          | prod/C/out[1]                      |                        |                2 |              8 |
+|  clk_IBUF_BUFG          | prod/C/E[0]                        | prod/C/out[1]          |                3 |              9 |
+|  clk_IBUF_BUFG          | divi/z_reg[16]_i_1_n_0             | reset_IBUF             |                3 |             10 |
+|  clk_IBUF_BUFG          | c/E[0]                             |                        |                4 |             16 |
+|  clk_IBUF_BUFG          | c/rezultat_reg[15][0]              | c/SR[0]                |                7 |             16 |
+|  clk_IBUF_BUFG          |                                    | reset_IBUF             |                7 |             18 |
+|  clk_IBUF_BUFG          |                                    | d/fd/temp              |                8 |             31 |
+|  clk_IBUF_BUFG          |                                    | fd/temp                |                8 |             31 |
+|  clk_IBUF_BUFG          |                                    |                        |               12 |             33 |
++-------------------------+------------------------------------+------------------------+------------------+----------------+
+
+
++--------+-----------------------+
+| Fanout | Number of ControlSets |
++--------+-----------------------+
+| 1      |                     1 |
+| 2      |                     1 |
+| 3      |                     1 |
+| 4      |                     3 |
+| 5      |                     1 |
+| 7      |                     1 |
+| 8      |                     4 |
+| 9      |                     1 |
+| 10     |                     1 |
+| 16+    |                     6 |
++--------+-----------------------+
+
+
